@@ -1,0 +1,645 @@
+﻿document,quotation,codes,comment
+P01,"I’m in my second year of my CS master’s and actively job hunting for full-time roles starting after graduation. Right now, I’m applying pretty consistently—mainly backend and general software engineering positions—and I’ve gotten a few interview rounds but nothing finalized yet. I’m also refining my resume and doing targeted prep based on the roles I’m aiming for, instead of just mass applying.","Job Search: Consistent Applications, Job Search: Targeted Preparation, Job Search: Resume Refinement",
+P01,"actively job hunting for full-time roles starting after graduation. Right now, I’m applying pretty consistently—mainly backend and general software engineering positions—and I’ve gotten a few interview rounds but nothing finalized yet. I’m also refining my resume and doing targeted prep based on the roles I’m aiming for, instead of just mass applying.","Full-time seeking, Strategy shift over time, Resume customization",
+P01,"What kind of positions are you mainly targeting? (intern / full-time)
+
+Which job-seeking platforms do you use most frequently?","Job Search: Target Positions, Job Search: Job Platforms",
+P01,"(the following question will focus on the most frequently platform)
+
+Mostly LinkedIn and Indeed.
+
+Part2 Usage Strategies","LinkedIn primary, Job Search: Indeed",
+P01,Mostly LinkedIn and Indeed.,"LinkedIn primary, Multi-platform use",
+P01,"Can you walk me through your typical job search process? （Recording procedure)
+
+How do you usually search for jobs?Do you use keywords, filters, or recommendations?","Keyword-based search, Search filters, Job Search: Recommendations",
+P01,I don’t rely on recommendations much—they’re usually noisy and not aligned with what I actually want.,"Recommendation Evaluation: Misalignment, Recommendation Evaluation: Noise",
+P01,"Most of my search is keyword + filters driven. I’ll use very specific keywords like “backend engineer,” “distributed systems,” or “new grad software engineer,” then narrow it down with filters—location, visa sponsorship (when available), experience level, and sometimes company size.","Keyword-based search, Search filters, Job Search: Job Roles, Visa or sponsorship concern, Job Search: Experience Level, Job Search: Company Size",
+P01,"Do you customize your resume for different applications? Why or why not?
+
+Yeah, but not fully from scratch every time—that’s not scalable. I keep a base resume and then tweak keywords and a few bullet points depending on the role.","Resume customization, Keyword-based search, Job Search: Base Resume",
+P01,"For example, if it’s more backend-heavy, I’ll emphasize distributed systems and infrastructure work. If it’s more product-oriented, I’ll highlight impact and user-facing features.","Job Relevance: Tailoring, Job Relevance: Skills, Job Relevance: Job Focus",
+P01,"The main reason is ATS filtering—if your resume doesn’t match the job description, you’re filtered out before a human even sees it.","ATS or AI filtering, Job Search: Resume Matching",
+P01,"How do you distribute your time across different platforms?
+
+Most of my time goes to LinkedIn—probably around 60–70%. Then Indeed maybe 20%.","LinkedIn primary, Job Search: Indeed, Job Search: Time Allocation",
+P01,"Handshake is more occasional, mostly for new grad roles.
+
+I also spend some time directly on company career pages, especially for companies I actually care about. That part is lower volume but higher quality.","Job Search: Handshake, Company career pages, Job Search: Job Quality",
+P01,"Part 3: Perception
+
+How useful do you find job recommendations? Do you trust them? Why or why not?
+
+Honestly, not very useful. I don’t really trust them.","Platform Usefulness: Trust Issues, Platform Usefulness: Low Usefulness",
+P01,"Do you feel the platform helps you find relevant jobs? How about your process now?
+
+The platform itself is more like a database, not a smart assistant.It helps in the sense that it aggregates postings, but the “finding relevant jobs” part mostly depends on how well I search. My process now is very manual: refined keyword searches, saved filters, and checking them daily.","Job Search: Manual Search, Job Search: Keyword Refinement, Job Search: Daily Checks",
+P01,"Do you understand why certain jobs are recommended to you?
+
+Not really. The logic isn’t transparent.
+
+Sometimes I can guess—it’s probably based on my profile or previous applications—but a lot of recommendations just don’t make sense.","Recommendation Evaluation: Transparency, Recommendation Evaluation: Profile Matching, Recommendation Evaluation: Logic",
+P01,"How easy or difficult is it to complete an application?
+
+It depends on the company.
+
+If it’s a quick apply, it’s easy—maybe 2–3 minutes. But a lot of companies still require manual entry of everything, even after uploading a resume. That’s where it becomes tedious and time-consuming.","Job Search: Quick Apply, Job Search: Manual Entry, Job Search: Time-consuming",
+P01,"Part 4: Challenges & Friction
+
+Can you describe a frustrating experience when using job platforms?
+
+One of the most frustrating things is applying to a role, spending 20–30 minutes on it, and then never hearing back. No feedback, no status update—just silence.","Response Management: Frustration, Low response and ghosting, Response Management: Feedback Lack",
+P01,"Another issue is duplicate or outdated postings. You apply, and later realize the position was already filled or not actively hiring.","Job Search: Duplicate Postings, Job Search: Outdated Listings",
+P01,"What are the biggest challenges you face during job search?
+
+Low response rate is the biggest one. You can do everything “right” and still get ignored.Also, the signal-to-noise ratio is bad—too many irrelevant postings, not enough high-quality matches.","Response Management: Low Response Rate, Response Management: Ignored Applications, Response Management: Challenge",
+P01,"Do you feel the process becomes repetitive? In what way?
+
+Yes, very repetitive.
+
+You’re basically doing the same steps over and over: search → click → read → apply → repeat. And a lot of applications require re-entering the same information.","Job Search: Repetitive Process, Job Search: Application Steps, Job Search: Information Re-entry",
+P01,"QDo you ever feel overwhelmed by the number of job postings?
+
+Not exactly overwhelmed—more desensitized.","Job Search: Desensitization, Job Search: Passive Approach",
+P01,"There are a lot of postings, but many of them aren’t actually relevant or realistic, so you end up filtering aggressively anyway.","ATS or AI filtering, Job Relevance: Irrelevance, Job Relevance: Realism",
+P01,"Part 5: Coping & Strategy
+
+How do you deal with rejection or low response rates?
+
+At some point, you just treat it as a numbers game.","Response Management: Numbers Game, Response Management: Rejection Management",
+P01,"If you take every rejection personally, it’s not sustainable. So I focus more on improving things I can control—resume, projects, interview prep.","Emotional Burden: Rejection, Emotional Burden: Coping Strategies, Emotional Burden: Control",
+P01,"Have you changed your strategy over time? How?
+
+Yes. Initially I was mass applying without much filtering. That didn’t work well.Now I’m more targeted—better keyword searches, selective applications, and some networking instead of just blindly applying.","Job Search: Targeted Approach, Job Search: Keyword Searches, Networking and referrals",
+P01,"How do you manage your time during job search?
+
+I usually batch tasks. For example, I’ll spend a fixed block of time just applying, and another block for interview prep.","Job Search: Time Management, Job Search: Task Batching",
+P01,"If you don’t structure it, it can easily take over your entire day without real progress.
+
+Do you use any external tools or methods?","Job Search: Time Management, Job Search: Structure, Job Search: Job Search Strategy",
+P01,"Mostly spreadsheets to track applications.
+
+Also some scripts or alerts for new postings, but nothing too complex. The main improvement is just being systematic.","Job Search: Spreadsheets, Job Search: Systematic Tracking, Job Search: Alerts",
+P01,"Part 6: Improvement
+
+ If you could improve one thing about job platforms, what would it be?
+
+Better matching and transparency.Right now, recommendations feel random. If platforms could clearly explain why a job is recommended—and actually improve relevance—that would save a lot of time.","Recommendation Evaluation: Clarity, Manual relevance judgment, Recommendation Evaluation: Transparency",
+P01,"Is there anything else you would like to share?
+
+The current process is inefficient by design.
+
+Platforms optimize for engagement, not for actually helping candidates get jobs. So a lot of the burden is still on the user to filter, verify, and optimize everything manually.","Job Search: Manual Filtering, Job Search: Verification, Job Search: Optimization, Job Search: Inefficiency",
+P02,"Phd student 2nd CS
+
+Part 1: Warm-up
+
+Q: Can you briefly describe your current job search status?
+
+I’m a second-year CS PhD, and right now I’m looking for part-time opportunities, mostly something flexible that can fit around research. I wouldn’t say I’m aggressively applying—more like passively exploring and following up on opportunities when they come up.","Job Search: Passive Search, Job Search: Flexible Opportunities, Job Search: Part-time Jobs",
+P02,"Q: What kind of positions are you mainly targeting? (intern / full-time)
+
+Mainly part-time or research-related roles. Things like research assistant positions, or part-time engineering roles that are somewhat aligned with my research area.","Job Search: Part-time Roles, Job Search: Research Positions, Job Search: Alignment with Research",
+P02,"Q: Which job-seeking platforms do you use most frequently?
+
+I don’t use platforms that much, to be honest.","Job Search: Infrequent Use, Job Search: Limited Engagement",
+P02,"If I had to name one, probably LinkedIn occasionally. But most opportunities I hear about are through advisors, labmates, or people in my network.","Networking and referrals, Job Search: Advisors, Job Search: Labmates, LinkedIn primary",
+P02,"Part 2: Usage Strategies
+
+Q: Can you walk me through your typical job search process?
+
+It’s not very structured. Usually it starts with someone mentioning an opportunity—like a professor forwarding an email or a friend sharing something. Then I might follow up directly or send my CV.","Job Search: Informal Channels, Job Search: Recommendations, Networking and referrals",
+P02,"If I don’t have anything going on, I might browse LinkedIn briefly, but that’s not my main channel.
+
+Q: How do you usually search for jobs? Do you use keywords, filters, or recommendations?","LinkedIn primary, Job Search: Browsing, Job Search: Job Search Channels",
+P02,"When I do use platforms, it’s pretty basic—just simple keyword searches like “research assistant” or “part-time software engineer.”","Job Search: Keyword Searches, Job Search: Job Titles",
+P02,I don’t really rely on filters or recommendations. I feel like I don’t use the platform enough for it to learn anything meaningful about me.,"Recommendation Evaluation: Personal Engagement, Recommendation Evaluation: Platform Understanding",
+P02,"Q: Do you customize your resume for different applications? Why or why not?
+
+Not much. I mostly use the same CV.","Job Search: Standardization, Job Search: Minimal Customization",
+P02,"Since a lot of what I apply to is research-related or referral-based, people care more about my publications and background rather than tailoring for a specific job description.","Job Search: Research Applications, Networking and referrals, Job Search: Publications, Job Search: Background",
+P02,"Q: How do you distribute your time across different platforms?
+
+Very little time overall.
+
+If anything, maybe a few minutes occasionally on LinkedIn. Most of my “job search time” is actually just talking to people or following up on referrals.","Networking and referrals, Job Search: Minimal Platform Use",
+P02,"Part 3: Perception
+
+Q: How useful do you find job recommendations? Do you trust them? Why or why not?","Platform Usefulness: Low Usefulness, Platform Usefulness: Trust Issues, Recommendation Evaluation: Relevance, Job Search: Experience Level",
+P02,"I don’t really use them enough to have a strong opinion.
+
+From what I’ve seen, they don’t seem very relevant, but that might also be because my usage is low.","Job Relevance: Limited Usage, Job Relevance: Perception of Relevance",
+P02,"Q: Do you feel the platform helps you find relevant jobs? How about your process now?
+
+Not really. For my situation, platforms aren’t that helpful.","Job Search: Ineffectiveness, Job Search: Job Search Challenges",
+P02,"Most relevant opportunities come from people I know, not from searching. So the platform feels more like a backup option.","Networking and referrals, Job Search: Backup Option",
+P02,"Q: Do you understand why certain jobs are recommended to you?
+
+No, not really. It’s not very clear.
+
+Sometimes the recommendations feel random, but again, I don’t interact with the platform much.","Recommendation Evaluation: Clarity, Recommendation Evaluation: Randomness, Recommendation Evaluation: Platform Interaction",
+P02,"Q: How easy or difficult is it to complete an application?
+
+It’s generally okay, but a bit repetitive.","Job Search: Manageability, Job Search: Repetitiveness",
+P02,"I don’t apply through platforms that often, so it’s not a major issue for me.
+
+Part 4: Challenges & Friction","Job Search: Limited Use, Job Search: Alternative Methods",
+P02,"Q: Can you describe a frustrating or difficult experience when using job platforms?
+
+I don’t have a very specific example, since I don’t rely on them heavily.","Job Search: Low reliance, Job Search: Job Platforms",
+P02,"But one thing I noticed is that a lot of postings don’t seem very relevant, so browsing can feel inefficient.","Job Relevance: Irrelevance, Job Search: Inefficiency",
+P02,"Q: What are the biggest challenges you face during job search?
+
+For me, it’s more about finding the right opportunity that aligns with my research and schedule.","Recommendation Evaluation: Misalignment, Job Relevance: Research Interests, Job Relevance: Schedule",
+P02,"There are fewer positions like that, and they’re often not publicly posted.
+
+Q: Do you feel the process becomes repetitive? In what way?","Job Search: Limited Opportunities, Job Search: Non-Public Listings",
+P02,"Not really, since I’m not applying at a high volume.
+
+My process is more irregular.
+
+Q: Do you ever feel overwhelmed by the number of job postings?","Job Search: Irregular Process, Job Search: Low Volume, Emotional Burden: Lack of Overwhelm, Emotional Burden: Emotional Stability",
+P02,"No. If anything, I ignore most of them.
+
+The issue is more about relevance than quantity.
+
+Part 5: Coping & Strategy","Job Relevance: Relevance, Job Relevance: Job Postings, Job Relevance: Quality over Quantity",
+P02,"Q: How do you deal with rejection or low response rates?
+
+I don’t apply enough through platforms to really experience that.","Response Management: Low Applications, Response Management: Minimized Rejection",
+P02,"For referrals, usually there’s at least some response, so it’s less of an issue.
+
+Q: Have you changed your strategy over time? How?","Networking and referrals, Response Management: Response Rates",
+P02,"Not significantly.
+
+I’ve always relied more on networking than platforms. If anything, I’ve become more selective over time.","Networking and referrals, Job Search: Selectivity",
+P02,"Q: How do you manage your time during job search?
+
+I don’t allocate dedicated time for it.
+
+It’s more opportunistic—if something comes up, I deal with it, otherwise I focus on research.","Job Search: Opportunistic, Job Search: Time Management",
+P02,"Q: Do you use any external tools or methods to improve your process?
+
+No, not really.
+
+My process is pretty lightweight.","Job Search: Lightweight Process, Job Search: No External Tools",
+P02,"Part 6: Improvement
+
+Q: If you could improve one thing about job platforms, what would it be?
+
+Better alignment with niche roles, especially research-related or flexible positions.","Job Relevance: Niche Roles, Job Relevance: Research Positions, Job Relevance: Flexibility",
+P02,"Right now, it feels very geared toward standard full-time industry jobs.
+
+Q: Is there anything else you would like to share?","Job Relevance: Full-time Positions, Job Relevance: Industry Focus",
+P02,"For people in PhD programs, platforms are not the primary channel.
+
+A lot of opportunities exist in informal networks, which platforms don’t really capture well.","Job Search: Informal Networks, Job Search: Limited Platform Use",
+P02,"Phd student 2nd CS
+
+Part 1: Warm-up
+
+Q: Can you briefly describe your current job search status?
+
+I’m a second-year CS PhD, and right now I’m looking for part-time opportunities, mostly something flexible that can fit around research. I wouldn’t say I’m aggressively applying—more like passively exploring and following up on opportunities when they come up.","Job Search: Passive Search, Job Search: Flexible Opportunities, Job Search: Part-time Jobs",
+P02,"Q: What kind of positions are you mainly targeting? (intern / full-time)
+
+Mainly part-time or research-related roles. Things like research assistant positions, or part-time engineering roles that are somewhat aligned with my research area.","Job Search: Part-time roles, Job Search: Research positions, Job Search: Alignment with research",
+P02,"Q: Which job-seeking platforms do you use most frequently?
+
+I don’t use platforms that much, to be honest.","Job Search: Infrequent Use, Job Search: Limited Engagement",
+P02,"If I had to name one, probably LinkedIn occasionally. But most opportunities I hear about are through advisors, labmates, or people in my network.","Networking and referrals, Job Search: Advisors, Job Search: Labmates, LinkedIn primary",
+P02,"Part 2: Usage Strategies
+
+Q: Can you walk me through your typical job search process?
+
+It’s not very structured. Usually it starts with someone mentioning an opportunity—like a professor forwarding an email or a friend sharing something. Then I might follow up directly or send my CV.","Job Search: Informal Channels, Job Search: Recommendations, Networking and referrals",
+P02,"If I don’t have anything going on, I might browse LinkedIn briefly, but that’s not my main channel.
+
+Q: How do you usually search for jobs? Do you use keywords, filters, or recommendations?","LinkedIn primary, Job Search: Job Browsing, Job Search: Main Channel",
+P02,"When I do use platforms, it’s pretty basic—just simple keyword searches like “research assistant” or “part-time software engineer.”","Job Search: Keyword Searches, Job Search: Job Titles",
+P02,I don’t really rely on filters or recommendations. I feel like I don’t use the platform enough for it to learn anything meaningful about me.,"Recommendation Evaluation: Personal Engagement, Recommendation Evaluation: Platform Understanding",
+P02,"Q: Do you customize your resume for different applications? Why or why not?
+
+Not much. I mostly use the same CV.","Job Search: Standardization, Job Search: Base Resume, Job Search: Job Applications",
+P02,"Since a lot of what I apply to is research-related or referral-based, people care more about my publications and background rather than tailoring for a specific job description.","Job Search: Research Applications, Networking and referrals, Job Search: Publications, Job Search: Background",
+P02,"Q: How do you distribute your time across different platforms?
+
+Very little time overall.
+
+If anything, maybe a few minutes occasionally on LinkedIn. Most of my “job search time” is actually just talking to people or following up on referrals.","Networking and referrals, LinkedIn primary, Job Search: Time Management",
+P02,"Part 3: Perception
+
+Q: How useful do you find job recommendations? Do you trust them? Why or why not?","Platform Usefulness: Low Usefulness, Platform Usefulness: Trust Issues, Recommendation Evaluation: Relevance",
+P02,"I don’t really use them enough to have a strong opinion.
+
+From what I’ve seen, they don’t seem very relevant, but that might also be because my usage is low.","Job Relevance: Limited Usage, Job Relevance: Perception of Relevance",
+P02,"Q: Do you feel the platform helps you find relevant jobs? How about your process now?
+
+Not really. For my situation, platforms aren’t that helpful.","Job Search: Ineffectiveness, Job Search: Job Search Challenges",
+P02,"Most relevant opportunities come from people I know, not from searching. So the platform feels more like a backup option.","Networking and referrals, Job Search: Backup Option",
+P02,"Q: Do you understand why certain jobs are recommended to you?
+
+No, not really. It’s not very clear.
+
+Sometimes the recommendations feel random, but again, I don’t interact with the platform much.","Recommendation Evaluation: Clarity, Recommendation Evaluation: Randomness, Recommendation Evaluation: Platform Interaction",
+P02,"Q: How easy or difficult is it to complete an application?
+
+It’s generally okay, but a bit repetitive.","Job Search: Manageability, Job Search: Repetitiveness",
+P02,"I don’t apply through platforms that often, so it’s not a major issue for me.
+
+Part 4: Challenges & Friction","Job Search: Limited Use, Job Search: Alternative Methods",
+P02,"Q: Can you describe a frustrating or difficult experience when using job platforms?
+
+I don’t have a very specific example, since I don’t rely on them heavily.","Job Search: Limited Use, Job Search: Job Platforms",
+P02,"But one thing I noticed is that a lot of postings don’t seem very relevant, so browsing can feel inefficient.","Job Relevance: Irrelevance, Job Search: Inefficiency",
+P02,"Q: What are the biggest challenges you face during job search?
+
+For me, it’s more about finding the right opportunity that aligns with my research and schedule.","Recommendation Evaluation: Misalignment, Job Relevance: Research Interests, Job Relevance: Schedule",
+P02,"There are fewer positions like that, and they’re often not publicly posted.
+
+Q: Do you feel the process becomes repetitive? In what way?","Job Search: Limited Opportunities, Job Search: Non-public Listings",
+P02,"Not really, since I’m not applying at a high volume.
+
+My process is more irregular.
+
+Q: Do you ever feel overwhelmed by the number of job postings?","Job Search: Irregular Process, Job Search: Low Volume",
+P02,"No. If anything, I ignore most of them.
+
+The issue is more about relevance than quantity.
+
+Part 5: Coping & Strategy","Job Relevance: Relevance, Job Relevance: Job Postings, Job Relevance: Quality over Quantity",
+P02,"Q: How do you deal with rejection or low response rates?
+
+I don’t apply enough through platforms to really experience that.","Response Management: Limited Engagement, Response Management: Avoidance Strategy",
+P02,"For referrals, usually there’s at least some response, so it’s less of an issue.
+
+Q: Have you changed your strategy over time? How?","Networking and referrals, Response Management: Response Rates, Low response and ghosting",
+P02,"Not significantly.
+
+I’ve always relied more on networking than platforms. If anything, I’ve become more selective over time.","Networking and referrals, Job Search: Selectivity",
+P02,"Q: How do you manage your time during job search?
+
+I don’t allocate dedicated time for it.
+
+It’s more opportunistic—if something comes up, I deal with it, otherwise I focus on research.","Job Search: Opportunistic, Job Search: Time Management",
+P02,"Q: Do you use any external tools or methods to improve your process?
+
+No, not really.
+
+My process is pretty lightweight.","Job Search: Lightweight Process, Job Search: No External Tools",
+P02,"Part 6: Improvement
+
+Q: If you could improve one thing about job platforms, what would it be?
+
+Better alignment with niche roles, especially research-related or flexible positions.","Job Relevance: Niche Roles, Job Relevance: Research Positions, Job Relevance: Flexibility",
+P02,"Right now, it feels very geared toward standard full-time industry jobs.
+
+Q: Is there anything else you would like to share?","Job Relevance: Standardization, Job Relevance: Industry Focus",
+P02,"For people in PhD programs, platforms are not the primary channel.
+
+A lot of opportunities exist in informal networks, which platforms don’t really capture well.","Job Search: Informal Networks, Job Search: Digital Platforms",
+P03,"Part 1: Warm-up
+
+Can you briefly describe your current job search status?
+
+Mainly focusing on finding a full-time job.","Job Search: Full-time Job, Job Search: Job Search Focus",
+P03,"What type of positions are you primarily looking for? (Internship / Full-time)
+
+Which job search platforms do you use most often?","Job Search: Job Platforms, Job Search: Internships, Job Relevance: Full-time Positions",
+P03,"(The following questions will mainly focus on the platform you use most frequently.)
+
+Mostly LinkedIn, and also some company websites.","LinkedIn primary, Job Search: Company Websites",
+P03,"Part 2: Usage Strategies
+
+Can you walk me through your typical job search process? (You may demonstrate while speaking and screen-record.)","Job Search: Digital Platforms, Job Search: Job Search Process, Job Search: Screen Recording",
+P03,"Sure.
+
+How do you usually search for jobs? Do you use keywords, filters, or rely on platform recommendations?","Job Search: Keyword Searches, Search filters, Job Search: Recommendations",
+P03,"Mostly I filter manually.
+
+Do you tailor your resume for different positions? Why or why not?
+
+Yes. A friend told me that resumes are often screened by AI first, so if it doesn’t match well, it gets filtered out directly.","Job Search: Manual Filtering, Job Search: Job Listings",
+P03,"How do you allocate your time across different job platforms?
+
+I mainly browse jobs on LinkedIn, but I spend a lot of time filling out applications on company websites.","LinkedIn primary, Job Search: Company Websites, Job Search: Job Applications",
+P03,"Part 3: Perception
+
+How helpful do you find platform job recommendations? Do you trust them? Why?
+
+They are somewhat useful. Some newly posted positions show up there.","Platform Usefulness: Low Usefulness, Platform Usefulness: Trust Issues, Recommendation Evaluation: New Positions",
+P03,Do you think the platform helps you find suitable jobs? How does it compare to your current approach?,"Job Search: Job Suitability, Job Search: Comparison, Job Search: Job Search Approach",
+P03,"I haven’t found a job yet, so it’s hard to say how helpful it is.
+
+Can you understand why the platform recommends certain jobs to you?","Job Search: Uncertainty, Job Search: Job Search Status, Recommendation Evaluation: Job Recommendations, Recommendation Evaluation: Evaluation Criteria, Job Relevance: Job Relevance, Job Relevance: Personal Experience, Emotional Burden: Uncertainty, Response Management: Frustration, Platform Usefulness: Mixed Perception, Platform Usefulness: Platform Helpfulness",
+P03,"Sometimes yes. For example, as a recent graduate, I get recommendations for entry-level positions that don’t require experience.","Job Search: Experience Level, Recommendation Evaluation: Entry-Level Positions",
+P03,"Do you find it easy or difficult to complete an application on the platform? Why?
+
+On the platform, it’s quite easy—just upload a resume.","Job Search: Ease of Use, Job Search: Resume Upload",
+P03,"Part 4: Challenges & Friction
+
+Can you describe a frustrating or difficult experience when using job platforms?","Response Management: Frustration, Job Search: Job Search Challenges",
+P03,"The biggest issue is not getting any response after applying, which is very stressful.
+
+What is the biggest challenge in your job search overall?","Response Management: Stress, Response Management: Feedback Lack, Response Management: Challenge",
+P03,"Repeatedly filling out the same information is really annoying.
+
+Part 5: Coping & Strategy
+
+How do you usually cope when you don’t receive a response or get rejected?","Response Management: Frustration, Coping Strategies: Repetition",
+P03,"There’s not much I can do—just keep applying to new positions.
+
+Have you adjusted your job search strategy? How?","Job Search: Continuous Applications, Job Search: Job Search Strategy",
+P03,"I consult friends and learn from their approaches. Recently, I started asking for referral codes on Nowcoder to increase my chances.","Job Search: Peer Consultation, Job Search: Referral Codes, Job Search: Digital Platforms",
+P03,"How do you plan and manage your job search time?
+
+Do you use any additional tools or methods to improve efficiency (e.g., plugins, spreadsheets, AI tools)?","Job Search: Time Management, Job Search: Efficiency Tools, Job Search: Job Search Strategies",
+P03,"Yes, I use AI to revise my resume.
+
+Part 6: Improvement
+
+If you could improve one thing about job platforms, what would it be?","Job Search: AI Tools, Job Search: Resume Enhancement",
+P03,I wish there were a one-click resume autofill. Repeatedly entering the same information is very frustrating.,"Job Search: Inefficiency, Response Management: Frustration, Job Search: Automation",
+P03,"Mainly focusing on finding a full-time job.
+
+What type of positions are you primarily looking for? (Internship / Full-time)","Job Relevance: Full-time Positions, Job Relevance: Job Focus",
+P03,"Which job search platforms do you use most often?
+
+(The following questions will mainly focus on the platform you use most frequently.)","Job Search: Job Platforms, Job Search: Frequency",
+P03,"Mostly LinkedIn, and also some company websites.
+
+Part 2: Usage Strategies
+
+Can you walk me through your typical job search process? (You may demonstrate while speaking and screen-record.)","LinkedIn primary, Job Search: Company Websites",
+P03,"Sure.
+
+How do you usually search for jobs? Do you use keywords, filters, or rely on platform recommendations?","Job Search: Keyword Searches, Search filters, Job Search: Recommendations",
+P03,"Mostly I filter manually.
+
+Do you tailor your resume for different positions? Why or why not?
+
+Yes. A friend told me that resumes are often screened by AI first, so if it doesn’t match well, it gets filtered out directly.","Job Search: Manual Filtering, Job Search: Job Listings",
+P03,"How do you allocate your time across different job platforms?
+
+I mainly browse jobs on LinkedIn, but I spend a lot of time filling out applications on company websites.","LinkedIn primary, Job Search: Company Websites, Job Search: Job Applications",
+P03,"Part 3: Perception
+
+How helpful do you find platform job recommendations? Do you trust them? Why?
+
+They are somewhat useful. Some newly posted positions show up there.","Platform Usefulness: Low Usefulness, Platform Usefulness: Trust Issues, Recommendation Evaluation: New Positions",
+P03,Do you think the platform helps you find suitable jobs? How does it compare to your current approach?,"Job Search: Job Search Tool, Job Search: Suitability",
+P03,"I haven’t found a job yet, so it’s hard to say how helpful it is.
+
+Can you understand why the platform recommends certain jobs to you?","Job Search: Uncertainty, Job Search: Job Search Status, Recommendation Evaluation: Job Recommendations, Recommendation Evaluation: Evaluation Criteria, Job Relevance: Job Relevance, Job Relevance: Personal Experience, Response Management: Frustration, Emotional Burden: Uncertainty, Platform Usefulness: Low Usefulness, Platform Usefulness: Negative Perception",
+P03,"Sometimes yes. For example, as a recent graduate, I get recommendations for entry-level positions that don’t require experience.","Job Search: Experience Level, Recommendation Evaluation: Entry-Level Positions",
+P03,"Do you find it easy or difficult to complete an application on the platform? Why?
+
+On the platform, it’s quite easy—just upload a resume.","Job Search: Ease of Use, Job Search: Resume Upload",
+P03,"The biggest issue is not getting any response after applying, which is very stressful.
+
+What is the biggest challenge in your job search overall?","Response Management: Stress, Response Management: Lack of Feedback",
+P03,"Repeatedly filling out the same information is really annoying.
+
+Part 5: Coping & Strategy
+
+How do you usually cope when you don’t receive a response or get rejected?","Response Management: Frustration, Coping Strategies: Repetition",
+P03,"There’s not much I can do—just keep applying to new positions.
+
+Have you adjusted your job search strategy? How?","Job Search: Continuous Applications, Job Search: Job Search Strategy",
+P03,"I consult friends and learn from their approaches. Recently, I started asking for referral codes on Nowcoder to increase my chances.","Job Search: Peer Consultation, Job Search: Referral Codes, Job Search: Digital Platforms",
+P03,"How do you plan and manage your job search time?
+
+Do you use any additional tools or methods to improve efficiency (e.g., plugins, spreadsheets, AI tools)?","Job Search: Time Management, Job Search: Efficiency Tools, Job Search: No External Tools, Job Search: Alternative Methods, Job Search: Inefficiency, Job Relevance: Perception of Relevance",
+P03,"Yes, I use AI to revise my resume.
+
+Part 6: Improvement
+
+If you could improve one thing about job platforms, what would it be?","Job Search: AI Tools, Job Search: Resume Enhancement",
+P03,I wish there were a one-click resume autofill. Repeatedly entering the same information is very frustrating.,"Job Search: Inefficiency, Response Management: Frustration, Job Search: Automation",
+P04,"Phd 2nd year
+
+Part 1: Warm-up
+
+Can you briefly describe your current job search status?
+
+I am currently exploring internship opportunities that are related to my research background. My research focuses on GPU computing, parallel algorithms, WebGPU, and performance optimization. I am still in the process of identifying suitable positions and understanding which job titles best match my experience.","Job Search: Internship Opportunities, Job Search: Alignment with Research, Job Search: Job Title Matching",
+P04,"What kind of positions are you mainly targeting? Intern / full-time?
+
+I am mainly targeting internship positions, especially roles related to GPU performance, AI infrastructure, ML systems, and kernel optimization. I am also interested in roles that involve CUDA, Triton, profiling, and AI inference optimization.","Job Search: Internship Focus, Job Search: Technical Roles, Job Search: Targeted Search",
+P04,"Which job-seeking platforms do you use most frequently?
+
+I mainly use LinkedIn, company career pages, and sometimes Handshake. LinkedIn is useful for discovering job titles and similar roles, while company websites usually provide more detailed and official job descriptions.","LinkedIn primary, Job Search: Company Websites, Job Search: Job Discovery",
+P04,"Part 2: Usage Strategies
+
+Can you walk me through your typical job search process?
+
+My typical process starts with searching for keywords related to my research area, such as GPU, CUDA, performance engineering, AI infrastructure, ML systems, and inference optimization. After finding a position, I usually read the job description carefully to see whether it involves low-level optimization, GPU programming, profiling, or system performance.","Job Search: Keyword Searches, Job Search: Job Description, Job Search: Research Area",
+P04,"If the role is just a general software engineering position without any connection to GPU or systems, I usually skip it. I focus more on whether my WebGPU and parallel computing experience can match the role.","Job Relevance: Skills Alignment, Job Relevance: Job Criteria",
+P04,"How do you usually search for jobs?
+
+I usually search by keywords. Some common keywords I use are:
+
+GPU performance engineer","Job Search: Keyword Searches, Job Search: Job Titles",
+P04,"CUDA intern
+
+AI infrastructure intern
+
+ML systems intern
+
+AI inference optimization
+
+GPU kernel optimization","Job Search: Internship Roles, Job Search: AI Tools, Job Search: ML, Job Search: Optimization",
+P04,"performance engineering intern
+
+parallel computing intern
+
+systems research intern
+
+I also use filters such as internship, location, and date posted, but the keywords are more important because many relevant roles have different titles.","Search filters, Job Search: Keyword Searches, Job Search: Internships, Job Search: Job Titles",
+P04,"Do you customize your resume for different applications? Why or why not?
+
+Yes, but not for every single application. I usually customize my resume for positions that are highly related to my background. For example, if the role emphasizes CUDA or GPU kernel optimization, I would highlight my experience with parallel algorithms, GPU execution, benchmarking, and performance comparison.","Resume customization, Job Relevance: Relevance, Job Relevance: Skills",
+P04,"If the role focuses more on ML infrastructure or AI inference, I would emphasize the system and performance aspects of my research.","Job Relevance: Job Alignment, Job Relevance: Research Focus, Job Relevance: Role Specification",
+P04,"How do you distribute your time across different platforms?
+
+I spend more time on LinkedIn to discover positions and job titles, but I also check company career pages for more accurate information. Sometimes LinkedIn postings are not detailed enough, so I go to the company website to confirm the requirements.","LinkedIn primary, Job Search: Company Websites, Job Search: Job Discovery, Job Search: Information Verification",
+P04,"Part 3: Perception
+
+How useful do you find job recommendations? Do you trust them?
+
+I find job recommendations somewhat useful, but I do not fully trust them. They can help me discover some related positions, but many recommendations are too broad. For example, the platform may recommend general software engineering roles even though I am more interested in GPU computing, AI infrastructure, or performance optimization.","Platform Usefulness: Low Usefulness, Platform Usefulness: Trust Issues, Platform Usefulness: Specific Interests",
+P04,"Do you feel the platform helps you find relevant jobs?
+
+It helps to some extent, especially when I search with specific keywords. However, I still need to manually read the job descriptions to decide whether the role is actually relevant. A role title may look relevant, but the actual work may not involve GPU programming or performance optimization.","Job Search: Keyword Searches, Job Relevance: Manual Evaluation, Job Relevance: Job Alignment",
+P04,"Do you understand why certain jobs are recommended to you?
+
+Not always. Sometimes I can guess it is because of keywords like “machine learning,” “software engineer,” or “systems.” But I often do not know whether the platform understands my specific background in GPU algorithms and performance optimization.","Job Search: Keyword Searches, Recommendation Evaluation: Expertise, Job Search: Uncertainty",
+P04,"How easy or difficult is it to complete an application?
+
+The application process is usually repetitive. Many platforms ask for the same information, such as education, work experience, resume, and visa status. Even after uploading a resume, I still need to manually fill in the same fields.","Job Search: Repetitive Process, Job Search: Information Input, Job Search: Application Challenges",
+P04,"Part 4: Challenges and Friction
+
+Can you describe a frustrating or difficult experience when using job platforms?","Response Management: Frustration, Coping Strategies: Coping Mechanisms",
+P04,"One frustrating experience is that job titles are often ambiguous. For example, “ML systems intern” or “AI infrastructure intern” could mean very different things depending on the company. Some roles are about distributed training or model serving, while others may involve GPU kernel optimization. I need to spend extra time reading the full job description to understand whether it matches my background.","Job Relevance: Ambiguity, Job Search: Job Titles, Job Relevance: Job Description, Job Relevance: Background Match",
+P04,"What are the biggest challenges you face during job search?
+
+The biggest challenge is finding roles that truly match my research experience. My background is not just general software engineering or general machine learning. It is more focused on GPU computing, parallel algorithms, and performance optimization. These roles exist, but they are harder to search for because companies use different job titles.","Job Search: Alignment with Research, Job Search: Job Titles, Job Relevance: Niche Skills",
+P04,"Do you feel the process becomes repetitive?
+
+Yes. The process becomes repetitive because I need to search similar keywords across multiple platforms, read many job descriptions, and repeatedly fill out application forms. I also need to repeatedly judge whether a position is actually related to GPU or systems performance.","Job Search: Keyword Searches, Job Search: Job Descriptions, Job Search: Application Forms, Job Relevance: Job Assessment, Job Relevance: Relevance Criteria",
+P04,"Do you ever feel overwhelmed by the number of job postings?
+
+Yes, sometimes. There are many postings with similar titles, but only a small portion are truly relevant. The large number of postings makes it difficult to identify high-quality matches quickly.","Job Relevance: Job Postings, Job Relevance: Relevance, Job Relevance: Quality Matches",
+P04,"Part 5: Coping and Strategy
+
+How do you deal with rejection or low response rates?
+
+I try not to treat rejection personally. I understand that the job market is competitive and many roles require a very specific match. If I do not get responses, I review my resume and try to make my research experience more understandable to industry recruiters.","Response Management: Resilience, Response Management: Resume Improvement, Response Management: Market Competitiveness",
+P04,"Have you changed your strategy over time?
+
+Yes. At first, I searched more broadly for software engineering or machine learning roles. Later, I realized that my strongest match is with GPU performance, AI infrastructure, ML systems, and kernel optimization roles. So now I search with more specific keywords and focus on positions that align better with my research.","Job Search: Specificity, Job Search: Keyword Optimization, Job Search: Focus Areas",
+P04,"How do you manage your time during job search?
+
+I usually spend time first identifying relevant roles, then prioritizing the ones that are most aligned with my background. I do not apply to every role. I prefer to focus on positions where my GPU and systems experience can be clearly connected to the job requirements.","Job Search: Role Identification, Job Search: Prioritization, Job Search: Experience Alignment",
+P04,"Do you use any external tools or methods to improve your process?
+
+Yes. I use spreadsheets or notes to track positions, keywords, and application status. I also use AI tools to analyze job descriptions, identify important keywords, and adjust my resume wording for different types of roles.","Job Search: Systematic Tracking, Job Search: AI Tools, Alternative Strategies: Resume Adjustment",
+P04,"Part 6: Improvement
+
+If you could improve one thing about job platforms, what would it be?
+
+I would improve the relevance of job recommendations. I hope the platform can better understand specialized technical backgrounds, such as GPU computing, CUDA, Triton, AI inference, and performance optimization. Instead of only recommending general software engineering roles, it should explain why a position matches my skills.","Recommendation Evaluation: Relevance, Recommendation Evaluation: Specialization, Recommendation Evaluation: Explanation",
+P04,"Is there anything else you would like to share?
+
+For specialized research backgrounds, job search is not only about finding openings. It is also about translating academic experience into industry job titles. I need to understand whether my experience with WebGPU, parallel algorithms, and performance benchmarking should be framed as GPU performance engineering, AI infrastructure, ML systems, or kernel optimization.","Job Search: Job Title Translation, Job Search: Skill Alignment, Job Search: Industry Terminology",
+P05,"Part 1 Warm-up
+
+1. Can you briefly describe your current job search status?
+
+Right now, I am actively looking for jobs, but I am also still figuring out the best strategy for myself. I have been applying consistently, and I am trying to balance between searching, preparing materials, and following up on applications.","Job Search: Active Applications, Response Management: Avoidance Strategy, Job Search: Time Management",
+P05,"2. What kind of positions are you mainly targeting? (intern / full-time)
+
+Mainly, I am targeting full-time positions. But depending on the opportunity, I also look at internships, especially if they can lead to a full-time role later.","Job Relevance: Full-time Positions, Job Search: Internships, Job Search: Job Targeting",
+P05,"3. Which job-seeking platforms do you use most frequently?
+
+I use LinkedIn most frequently. I also check Indeed sometimes, and for some positions I go directly to company websites. But overall, LinkedIn is probably the platform I use the most.","LinkedIn primary, Job Search: Indeed, Job Search: Company Websites",
+P05,"Part 2 Usage Strategies
+
+4. Can you walk me through your typical job search process?
+
+Usually, I first open LinkedIn and check new postings. I search based on job titles or keywords that match my background and interests. If I find something relevant, I read the description carefully and decide whether it is worth applying. Then I may adjust my resume a little if needed, submit the application, and keep a record of what I applied for. Sometimes I also save positions first and come back later.","LinkedIn primary, Job Search: Job Titles, Job Search: Keyword Searches, Alternative Strategies: Resume Adjustment, Job Search: Application Tracking",
+P05,"5. How do you usually search for jobs? Do you use keywords, filters, or recommendations?
+
+Yes, I use all of them. I usually start with keywords, like a specific role title or technical area. Then I use filters such as location, experience level, and job type. I also look at recommendations, but I do not rely on them too much. I still prefer to search actively by myself.","Job Search: Keyword Searches, Search filters, Job Search: Active Search, Job Search: Recommendations",
+P05,"6. Do you customize your resume for different applications? Why or why not?
+
+Yes, but not for every single application. If the position is very relevant or important to me, I will adjust my resume to match the job description more closely. For example, I may change the order of projects or highlight certain skills. But if I apply to many similar positions, I usually use one main version to save time.","Resume customization, Job Relevance: Relevance, Job Search: Efficiency Tools",
+P05,"7. How do you distribute your time across different platforms?
+
+Most of my time is on LinkedIn. Then I spend some time on company websites, especially for companies I am really interested in. I use other platforms less often, mostly just to check if there are additional openings.","LinkedIn primary, Job Search: Company Websites, Job Search: Job Openings",
+P05,"Part 3 Perception
+
+8. How useful do you find job recommendations? Do you trust them? Why or why not?
+
+They are somewhat useful, but I do not fully trust them. Sometimes the recommendations are relevant, but sometimes they are too broad or not really a good match for my background. So I see them more as a starting point, not something I can depend on.","Recommendation Evaluation: Relevance, Recommendation Evaluation: Trustworthiness, Recommendation Evaluation: Starting Point",
+P05,9. Do you feel the platform helps you find relevant jobs? How about your process of finding jobs now?,"Job Relevance: Job Assessment, Job Relevance: Platform Effectiveness",
+P05,"It helps to some extent, especially in terms of convenience and access to many postings in one place. But I still feel that finding truly relevant jobs takes a lot of manual effort. Right now, my process is still quite active and repetitive. I have to search, compare, and judge a lot by myself.","Job Search: Active Search, Job Search: Manual Effort, Job Search: Repetitive Process",
+P05,"10. Do you understand why certain jobs are recommended to you?
+
+Not always. Sometimes I can guess it is because of my profile, major, or previous searches. But in many cases, it is not very clear to me why a specific job appears in my recommendations.","Recommendation Evaluation: Profile Matching, Recommendation Evaluation: Major, Recommendation Evaluation: Previous Searches, Recommendation Evaluation: Clarity",
+P05,"11. How easy or difficult is it to complete an application?
+
+It depends on the platform and company. Some applications are very easy and take just a few minutes. But others are more complicated, especially when I have to create an account, fill in repeated information, or answer additional questions. That part can be tiring.","Job Search: Application Complexity, Job Search: Platform Variation, Coping Strategies: Expectation Management, Coping Strategies: Effort Recognition, Emotional Burden: Cognitive Load, Emotional Burden: Tiring Process, Platform Usefulness: Variable Usefulness, Platform Usefulness: Application Process",
+P05,"One frustrating experience is when I spend a lot of time preparing an application, but then I never hear back. Another issue is that sometimes job descriptions are vague, or the recommended jobs are not actually relevant. It makes the process feel inefficient.","Response Management: Frustration, Job Search: Inefficiency, Low response and ghosting",
+P05,"13. What are the biggest challenges you face during job search?
+
+I think the biggest challenge is finding positions that are truly a good match, not just loosely related. Another challenge is the uncertainty, because even if I put in a lot of effort, I may still get no response. Also, managing time and staying motivated can be difficult.","Job Search: Job Title Matching, Job Relevance: Job Criteria, Job Relevance: Job Assessment",
+P05,"14. Do you feel the process becomes repetitive? In what way?
+
+Yes, definitely. I often need to upload the same resume, type in the same information again, and answer similar questions on different platforms. It feels repetitive and sometimes a little exhausting.","Job Search: Repetitiveness, Coping Strategies: Exhaustion",
+P05,"15. Do you ever feel overwhelmed by the number of job postings?
+
+Yes, sometimes. There are many postings, but not all of them are really relevant. So even though there are a lot of options, it still takes a lot of effort to identify the good ones.","Job Search: Job Quality, Job Relevance: Effort, Job Relevance: Relevance",
+P05,"Part 5 Coping & Strategy
+
+16. How do you deal with rejection or low response rates?
+
+I try to treat it as part of the process. Of course, it can be discouraging, but I remind myself that job search is often a numbers game to some extent. I usually focus on improving my materials and continuing to apply instead of thinking too much about one rejection.","Response Management: Resilience, Response Management: Continuous Improvement, Response Management: Application Focus",
+P05,"17. Have you changed your strategy over time? How?
+
+Yes. At the beginning, I applied more broadly. Later, I became more selective and paid more attention to fit. I also started to optimize my resume more carefully and track applications more systematically. Over time, I feel my process has become a little more structured.","Job Search: Selectivity, Job Search: Resume Optimization, Job Search: Application Tracking",
+P05,"18. How do you manage your time during job search?
+
+I usually try to set aside a specific block of time for job searching, rather than checking platforms randomly all day. That helps me stay more focused and also reduces stress a little.","Job Search: Time Management, Job Relevance: Job Focus, Job Search: Stress Reduction",
+P05,"19. Do you use any external tools or methods to improve your process?
+
+Yes, sometimes I use spreadsheets or notes to track applications, deadlines, and responses. I also use resume editing tools or feedback from others to improve my application materials.","Job Search: Systematic Tracking, Job Search: Application Improvement, Job Search: AI Tools",
+P05,"Part 6 Improvement
+
+20. If you could improve one thing about job platforms, what would it be?
+
+I would improve the relevance and transparency of recommendations. I want to know more clearly why a job is being recommended to me, and I also want the platform to better understand what I am actually looking for.","Recommendation Evaluation: Relevance, Recommendation Evaluation: Transparency, Recommendation Evaluation: Platform Understanding",
+P05,"21. Is there anything else you would like to share?
+
+I think job platforms are useful, but they still put a lot of burden on users. Many parts of the process are convenient on the surface, but in reality, users still need to spend a lot of time filtering, interpreting, and repeating steps. So I think there is still a lot of room for improvement.","Platform Usefulness: Utility, Platform Usefulness: Burden, Response Management: Resume Improvement",
+P06,"acticely seek for a full time position. 
+
+What kind of positions are you mainly targeting? (intern / full-time)","Job Search: Active Search, Job Relevance: Full-time Positions",
+P06,"linkedin 
+
++ builtin + greenhouse for other jobs not on linkedin
+
+Part2 Usage Strategies
+
+Can you walk me through your typical job search process? （Recording procedure)","Job Search: Job Platforms, Job Search: Job Search Strategies, LinkedIn primary, Job Search: Greenhouse, Job Search: BuiltIn",
+P06,"i mostly using the people function and jobs function there, also check the posts when others share or up vote on some hiring/job posting and DM hiring managers and hiring people","Job Search: Digital Functions, Networking and referrals, Job Search: Direct Messaging",
+P06,"How do you usually search for jobs?Do you use keywords, filters, or recommendations?
+
+basically using job title + location","Job Search: Keyword Searches, Job Search: Location",
+P06,"Do you customize your resume for different applications? Why or why not?
+
+No customize for company, but have versions for different concentration","Job Search: Resume Versions, Job Search: Concentration Focus",
+P06,"I had 3 version for slightly different cases, but since i am a senior/lead level, so company are pretty open if i wear different hats.","Job Search: Tailored Applications, Job Search: Strategic Approach",
+P06,"How do you distribute your time across different platforms?
+
+80% on linkedin, 5% on SMS connecting with friends and coworkers, 5% on bulitin, 5% on greenhouse, 5% using search engine finding company i am interested","LinkedIn primary, Networking and referrals, Job Search: Job Platforms, Job Search: Time Distribution",
+P06,"Part3 Perception
+
+How useful do you find job recommendations?Do you trust them? Why or why not?
+
+linkedin recommendation system kinda focused on repost more sometime, which is not very informative, but i do bring some new openings.","Recommendation Evaluation: Informativeness, Recommendation Evaluation: Relevance, Job Search: Job Openings",
+P06,"Do you feel the platform helps you find relevant jobs? How about your process of finding jobs now?
+
+It helps reducing your anxious more than finding jobs, most application will ghost by HR, I knew they use AI to pick only 1-2% from all candidates, and the AI is not very good on making judgement instead of doing word count.","Job Search: Anxiety Reduction, ATS or AI filtering, Platform Usefulness: Application Process, Low response and ghosting, Response Management: Low Response Rates, Response Management: AI Impact, Emotional Burden: Anxiety, Emotional Burden: Job Search Stress, Emotional Burden: AI Awareness, Platform Usefulness: Perceived Helpfulness, Platform Usefulness: Anxiety Reduction, Platform Usefulness: AI Friction",
+P06,"Do you understand why certain jobs are recommended to you?
+
+I am a senior MLE, and have experience on recommending system, so yes","Job Search: Experience Level, Recommendation Evaluation: Platform Understanding, Recommendation Evaluation: Recommendation Systems",
+P06,"How easy or difficult is it to complete an application?
+
+Overall it's easy, but the resume parser is not working well with Tex compiled PDF, so I need to copy and paste instead of trust resume parser to enter my information.","Platform Usefulness: Application Process, Resume parser problems, Job Search: Copy and Paste",
+P06,"No
+
+What are the biggest challenges you face during job search?
+
+sponsorship talk
+
+If no specific response,In will continue ask:","Visa or sponsorship concern, Job Search: Job Search Challenges",
+P06,"Do you feel the process becomes repetitive? In what way?
+
+Do you ever feel overwhelmed by the number of job postings?","Job Search: Repetitiveness, Job Search: Systematic Approach, Emotional Burden: Lack of Overwhelm, Emotional Burden: Emotional Burden",
+P06,"kinda, you know they are reposting those because the previous AI system filtered resume are bad.
+
+Part 5 Coping & Strategy","Job Search: Job Listings, ATS or AI filtering, Job Search: Resume Issues",
+P06,"How do you deal with rejection or low response rates?
+
+using referral more instead of just applying
+
+Have you changed your strategy over time? How?","Networking and referrals, Response Management: Strategy Change",
+P06,"No
+
+How do you manage your time during job search?
+
+preparing & interview > referral finding & applying","Job Search: Time Management, Job Search: Interview Preparation, Job Search: Referral Finding",
+P06,"Do you use any external tools or methods to improve your process?
+
+tried using agents to submit applications","Alternative Strategies: Agents, Alternative Strategies: Application Submission",

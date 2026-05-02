@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#74e0ae"/>
+    </marker>
+    <style>
+      .bg { fill: #1f1f1f; }
+      .title { fill: #74e0ae; font-family: Arial, Helvetica, sans-serif; font-size: 54px; font-weight: 800; }
+      .subtitle { fill: #e8e8e8; font-family: Arial, Helvetica, sans-serif; font-size: 24px; }
+      .label { fill: #ffffff; font-family: Arial, Helvetica, sans-serif; font-size: 25px; font-weight: 700; }
+      .small { fill: #f2f2f2; font-family: Arial, Helvetica, sans-serif; font-size: 22px; }
+      .theme-title { fill: #111111; font-family: Arial, Helvetica, sans-serif; font-size: 25px; font-weight: 800; }
+      .theme-text { fill: #222222; font-family: Arial, Helvetica, sans-serif; font-size: 19px; }
+      .code-box { fill: #2b2b2b; stroke: #7d7d7d; stroke-width: 2; rx: 8; }
+      .theme-box { fill: #e8fff3; stroke: #74e0ae; stroke-width: 3; rx: 10; }
+      .arrow { stroke: #74e0ae; stroke-width: 4; fill: none; marker-end: url(#arrow); }
+      .muted { fill: #bdbdbd; font-family: Arial, Helvetica, sans-serif; font-size: 20px; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="1600" height="900"/>
+
+  <text x="80" y="82" class="title">Code-to-Theme Development</text>
+  <text x="82" y="122" class="subtitle">Open codes were merged into broader analytic themes for the semi-structured interviews</text>
+
+  <text x="110" y="185" class="label">Cleaned Codes</text>
+  <text x="690" y="185" class="label">Theme Development</text>
+
+  <!-- Row 1 -->
+  <rect x="80" y="220" width="520" height="96" class="code-box"/>
+  <text x="110" y="255" class="small">Keyword-based search  |  Search filters</text>
+  <text x="110" y="287" class="small">Manual relevance judgment  |  Company career pages</text>
+  <path d="M 625 268 C 690 268, 720 268, 785 268" class="arrow"/>
+  <rect x="820" y="220" width="670" height="96" class="theme-box"/>
+  <text x="850" y="254" class="theme-title">Theme 1: Access Requires Relevance Work</text>
+  <text x="850" y="287" class="theme-text">Platforms provide access, but students still filter, compare, and judge fit manually.</text>
+
+  <!-- Row 2 -->
+  <rect x="80" y="340" width="520" height="96" class="code-box"/>
+  <text x="110" y="375" class="small">Recommendation usefulness  |  Recommendation distrust</text>
+  <text x="110" y="407" class="small">Recommendation opacity  |  Recommendation noise</text>
+  <path d="M 625 388 C 690 388, 720 388, 785 388" class="arrow"/>
+  <rect x="820" y="340" width="670" height="96" class="theme-box"/>
+  <text x="850" y="374" class="theme-title">Theme 2: Recommendations Are Useful but Untrusted</text>
+  <text x="850" y="407" class="theme-text">Recommendations help discovery, but students question their relevance and transparency.</text>
+
+  <!-- Row 3 -->
+  <rect x="80" y="460" width="520" height="112" class="code-box"/>
+  <text x="110" y="495" class="small">Repetitive application work  |  Resume parser problems</text>
+  <text x="110" y="527" class="small">ATS or AI filtering  |  Low response and ghosting</text>
+  <text x="110" y="559" class="small">Information overload  |  Emotional burden</text>
+  <path d="M 625 516 C 690 516, 720 516, 785 516" class="arrow"/>
+  <rect x="820" y="460" width="670" height="112" class="theme-box"/>
+  <text x="850" y="494" class="theme-title">Theme 3: Applications Create Invisible Labor</text>
+  <text x="850" y="527" class="theme-text">Students face repeated entry, parser errors, AI screening, ghosting, and uncertainty.</text>
+
+  <!-- Row 4 -->
+  <rect x="80" y="596" width="520" height="96" class="code-box"/>
+  <text x="110" y="631" class="small">Visa or sponsorship concern  |  Specialized background</text>
+  <text x="110" y="663" class="small">Ambiguous job titles  |  Prior experience strategies</text>
+  <path d="M 625 644 C 690 644, 720 644, 785 644" class="arrow"/>
+  <rect x="820" y="596" width="670" height="96" class="theme-box"/>
+  <text x="850" y="630" class="theme-title">Theme 4: Friction Depends on Background Constraints</text>
+  <text x="850" y="663" class="theme-text">Friction varies by sponsorship, specialization, seniority, and job-seeking goal.</text>
+
+  <!-- Row 5 -->
+  <rect x="80" y="716" width="520" height="96" class="code-box"/>
+  <text x="110" y="751" class="small">Networking and referrals  |  External tracking tools</text>
+  <text x="110" y="783" class="small">AI-assisted job search  |  Strategy shift over time</text>
+  <path d="M 625 764 C 690 764, 720 764, 785 764" class="arrow"/>
+  <rect x="820" y="716" width="670" height="96" class="theme-box"/>
+  <text x="850" y="750" class="theme-title">Theme 5: Students Build Workarounds</text>
+  <text x="850" y="783" class="theme-text">Students use referrals, tracking systems, AI tools, and targeted strategies to regain control.</text>
+
+  <text x="80" y="860" class="muted">Note: AI-generated codes were manually reviewed, merged, and organized into themes.</text>
+</svg>
